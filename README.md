@@ -118,7 +118,7 @@ Never. It moves bytes exactly as the server sends them, as fast as your networks
 <details>
 <summary><strong>Which browsers are supported?</strong></summary>
 
-Chrome, Firefox, and Edge, with automatic link detection and smart filtering.
+Mozilla Firefox, with automatic link detection and smart filtering.
 </details>
 
 <details>
@@ -129,7 +129,7 @@ Yes. Free to download and use.
 
 ## 🔗 Links
 
-[📦 Releases](https://github.com/Nothing-Just-a-Code/Aether-Download-Manager/releases) · [📚 Documentation](https://github.com/Nothing-Just-a-Code/Aether-Download-Manager/wiki) · [🐛 Report a bug](https://github.com/Nothing-Just-a-Code/Aether-Download-Manager/issues)
+[📦 Releases](https://github.com/Nothing-Just-a-Code/Aether-Download-Manager/releases) · [🐛 Report a bug](https://github.com/Nothing-Just-a-Code/Aether-Download-Manager/issues)
 
 <div align="center">
 
