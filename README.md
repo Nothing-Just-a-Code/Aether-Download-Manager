@@ -27,7 +27,7 @@ Aether combines multiple internet adapters on your machine — Wi-Fi, Ethernet, 
  one file, three networks (example)
 
  Wi-Fi      ───  80 Mbps ─┐
- Ethernet   ─── 300 Mbps ─┼──▶  A E T H E R  ──▶  ~380 Mbps
+ Ethernet   ─── 300 Mbps ─┼──▶  A E T H E R  ──▶  ~420 Mbps
  Hotspot    ───  40 Mbps ─┘
 ```
 
